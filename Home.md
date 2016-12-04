@@ -1,0 +1,1 @@
+Using http://www.rabbitmq.com/ as message broker middleware and the pika library to use it in python. Pika can be installed in pip, check the rabbitmq download links to run the broker service.
