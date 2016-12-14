@@ -1,1 +1,4 @@
-Using http://www.rabbitmq.com/ as message broker middleware and the pika library to use it in python. Pika can be installed in pip, check the rabbitmq download links to run the broker service.
+## Dependencies
+* [**RabbitMQ**](http://www.rabbitmq.com/download.html) as message broker middleware. Please check the RabbitMQ installation guide (note that Erlang is needed first).
+* **[pika](http://pika.readthedocs.io/en/0.10.0/)** library. Can be installed with _pip_: `pip install pika`
+* [**Pyro4**](https://pythonhosted.org/Pyro4/) library. Can be installed with _pip_: `pip install Pyro4`
