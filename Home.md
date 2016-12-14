@@ -27,7 +27,7 @@ The following use cases must be supported. The ones marked in bold are currently
 
 * **Once user has joined the game server, it can either create a new game session or join existing one**  
 
-* In case the user wants to create new game session, he/she has need to provide the desired size of the battle field, then the new game field is created and the user has to position his ships on flat map (no obstacles, just water). Once the ships are positioned, the creator player should wait for someone to join his game session. The creator player must be notified each time new player joined with his game session. Once the creator player is satisfied with the number of players who have joined, he may trigger the start of a battle.
+* **In case the user wants to create new game session, he/she has need to provide the desired size of the battle field, then the new game field is created and the user has to position his ships on flat map (no obstacles, just water). Once the ships are positioned, the creator player should wait for someone to join his game session. The creator player must be notified each time new player joined with his game session. Once the creator player is satisfied with the number of players who have joined, he may trigger the start of a battle.**
 
 *  In case users want to join the existing game session, he/she has to position his ships and wait for the master player to start the battle.
 
