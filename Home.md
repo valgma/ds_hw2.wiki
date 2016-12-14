@@ -27,7 +27,8 @@ The following use cases must be supported. The ones marked in bold are currently
 
 * **Once user has joined the game server, it can either create a new game session or join existing one**  
 
-* **In case the user wants to create new game session, he/she has need to provide the desired size of the battle field, then the new game field is created and the user has to position his ships on flat map (no obstacles, just water). Once the ships are positioned, the creator player should wait for someone to join his game session. The creator player must be notified each time new player joined with his game session. Once the creator player is satisfied with the number of players who have joined, he may trigger the start of a battle.**
+* **In case the user wants to create new game session, he/she has need to provide the desired size of the battle field, then the new game field is created and the user has to position his ships on flat map (no obstacles, just water). Once the ships are positioned, the creator player should wait for someone to join his game session. The creator player must be notified each time new player joined with his game session. Once the creator player is satisfied with the number of players who have joined, he may trigger the start of a battle.**  
+
 We have a ready mechanic, where the players who have joined place their ships and then press ready when they are ready to start. We also made it so every player has their own sea/sea area, where they place their ships, meaning they aren't on the same field. It was not explicitly stated whether the ships were all on one field or not and this is more in line with the 2 player battleship where ships are not on a shared field. This also avoids weird situations where the only way to win would be to bomb squares where your own ship lies etc.
 TODO: Show who is ready.
 
