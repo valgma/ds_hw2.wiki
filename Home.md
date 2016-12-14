@@ -28,8 +28,10 @@ The following use cases must be supported. The ones marked in bold are currently
 * **Once user has joined the game server, it can either create a new game session or join existing one**  
 
 * **In case the user wants to create new game session, he/she has need to provide the desired size of the battle field, then the new game field is created and the user has to position his ships on flat map (no obstacles, just water). Once the ships are positioned, the creator player should wait for someone to join his game session. The creator player must be notified each time new player joined with his game session. Once the creator player is satisfied with the number of players who have joined, he may trigger the start of a battle.**
+We have a ready mechanic, where the players who have joined place their ships and then press ready when they are ready to start. We also made it so every player has their own sea/sea area, where they place their ships, meaning they aren't on the same field. It was not explicitly stated whether the ships were all on one field or not and this is more in line with the 2 player battleship where ships are not on a shared field. This also avoids weird situations where the only way to win would be to bomb squares where your own ship lies etc.
+TODO: Show who is ready.
 
-*  In case users want to join the existing game session, he/she has to position his ships and wait for the master player to start the battle.
+*  **In case users want to join the existing game session, he/she has to position his ships and wait for the master player to start the battle.**
 
 * Once the game session has a battle running the game server must preserve the order of players, allowing them to shoot one after the other.  Each time the shoot is committed by a player, the server must notify the next one of his turn to shoot.
 
@@ -55,13 +57,10 @@ scores and the damaged ships (so called spectator mode)
 
 *  Player should be able to leave the game session at any moment (all his/her ships have
 to be removed from the game field)  
-– in case the creator-player is leaving the game-session the server selects the new
-owner among the remaining players  
-– in case only one player is involved in the game and the others already left,  the
-game session should end  
+– **in case the creator-player is leaving the game-session the server selects the new owner among the remaining players**  
+– **in case only one player is involved in the game and the others already left, the game session should end**  
 
-* Player should be able to disconnect and connect again without loosing his game ses-
-sion  
+* Player should be able to disconnect and connect again without loosing his game session  
 – disconnecting should result in leaving the game session  
 – in  case  the  player  did  disconnect  without  leaving  and  he/she  is  not  connected back for long time, then the creator player has liberty to withdraw the concerned player  
 – in case the creator player did disconnect without leaving and he/she is not connecting back long enough, the server selects the new owner among the remaining players  
