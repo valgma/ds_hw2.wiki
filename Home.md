@@ -23,7 +23,7 @@ The following use cases must be supported. The ones marked in bold are currently
 * **After nickname is specified user may select the game server to play on**  
 
 * **Server should not allow two users using the same nickname**
-* The player should be reject from joining the game server with the message to change his nickname
+* **The player should be reject from joining the game server with the message to change his nickname**
 
 * **Once user has joined the game server, it can either create a new game session or join existing one**  
 
