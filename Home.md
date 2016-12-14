@@ -9,3 +9,5 @@ After installing dependencies and making sure that RabbitMQ service has been sta
 To start a service, run following _python_ scripts:
 * `server_launcher.py` - to start a new server
 * `ui.py` - to start a new client
+
+## Gameplay
