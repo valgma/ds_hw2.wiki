@@ -1,9 +1,7 @@
 ## Dependencies
-* [**RabbitMQ**](http://www.rabbitmq.com/download.html) as message broker middleware. Please check the RabbitMQ installation guide (note that Erlang is needed first).  
-
-rabbitmqctl add_user DSHW2 DSHW2  
-
-rabbitmqctl set_permissions -p / DSHW2 ".*" ".*" ".*"  
+* [**RabbitMQ**](http://www.rabbitmq.com/download.html) as message broker middleware. Please check the RabbitMQ installation guide (note that Erlang is needed first). After installing _RabbitMQ_, you need to add user, simply run following commands in Rabbit folder 
+  * `rabbitmqctl add_user DSHW2 DSHW2`  
+  * `rabbitmqctl set_permissions -p / DSHW2 ".*" ".*" ".*"`  
 
 These users with these permissions are required.  
 
