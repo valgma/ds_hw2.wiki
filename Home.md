@@ -1,9 +1,11 @@
 ## Dependencies
 * [**RabbitMQ**](http://www.rabbitmq.com/download.html) as message broker middleware. Please check the RabbitMQ installation guide (note that Erlang is needed first).
-rabbitmqctl add_user DSHW2 DSHW2
+rabbitmqctl add_user DSHW2 DSHW2  
 
-rabbitmqctl set_permissions -p / DSHW2 ".*" ".*" ".*"
-These users with these permissions are required.
+rabbitmqctl set_permissions -p / DSHW2 ".*" ".*" ".*"  
+
+These users with these permissions are required.  
+
 * **[pika](http://pika.readthedocs.io/en/0.10.0/)** library. Can be installed with _pip_: `pip install pika`
 * [**Pyro4**](https://pythonhosted.org/Pyro4/) library. Can be installed with _pip_: `pip install Pyro4`
 
