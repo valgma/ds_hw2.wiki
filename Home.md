@@ -21,6 +21,15 @@ And the client must provide the IP of the server<br/>
 `raul:ds_hw2| ./ui.py 82.131.xxx.xxx`<br/>
 
 ## Gameplay
+First of all, server(s) should be started as stated in _Setup_. When client connects he is shown a screen where he has to input his username (unique), select server and press _Connect_.<br/>
+![](https://github.com/valgma/ds_hw2/blob/master/images/1.png)
+
+After that, the player is greeted with a _lobby_ room, where he sees the other players and games. Pinkish hue on player of means that they are involved in game, pinkis hue on game means it's going on and you cannot join. You have options to 
+* Join existing game. Select game that is not pinkish and press _Join Game_ button.
+* Create a new game. Enter name into _Game name_ box, adjust _Game size_ if desired and press _Create Game_ button.
+* Leave server
+
+![](https://github.com/valgma/ds_hw2/blob/master/images/2.png)
 
 ## Requirements
 
