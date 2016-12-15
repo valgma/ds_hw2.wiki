@@ -31,6 +31,10 @@ After that, the player is greeted with a _lobby_ room, where he sees the other p
 
 ![](https://github.com/valgma/ds_hw2/blob/master/images/2.png)
 
+Once you have created the game, you should specify the desired ship configuration for the game (how many 2-5 length ships should be in the game), make sure that they fit the gameboard. Once you're happy, hit _Confirm ships_. This fixes the setup for the current game and also notifies all other players. The topmost board in the center is your board where you can place your own ships and see hits from other players. Once you have confirmed the ship configuration, you can start placing the ships on your board (other players can do so on their own boards). Make sure no ships touch each other and there are exactly required number on the board. Once atleast one other player has placed their ships and pressed _Ready_ successfully (the ship configuration must be correct) you can start the game.
+
+![](https://github.com/valgma/ds_hw2/blob/master/images/3.png)
+
 ## Requirements
 
 The following use cases must be supported. The ones marked in bold are currently supported.
