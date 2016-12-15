@@ -16,6 +16,11 @@ To start a service, run following _python_ scripts:
 * `server_launcher.py` - to start a new server
 * `ui.py` - to start a new client
 
+In order to play outside of localhost, the server must also provide its external IP or hostname, like so:
+raul:ds_hw2| ./server_launcher.py 192.168.0.10 82.131.???.???
+And the client must provide the IP of the server
+raul:ds_hw2| ./ui.py 82.131.???.???
+
 ## Gameplay
 
 ## Requirements
