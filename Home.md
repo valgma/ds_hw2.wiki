@@ -20,9 +20,9 @@ In order to play outside of localhost, the server must also provide its external
 And the client must provide the IP of the server<br/>
 `raul:ds_hw2| ./ui.py 82.131.xxx.xxx`<br/>
 
-The following ports have to be forwarded:
-7777 (Pyro4 objects)
-5672 (RabbitMQ)
+The following ports have to be forwarded:  
+7777 (Pyro4 objects)  
+5672 (RabbitMQ)  
 ## Gameplay
 First of all, server(s) should be started as stated in _Setup_. When client connects he is shown a screen where he has to input his username (unique), select server and press _Connect_.<br/>
 ![](https://github.com/valgma/ds_hw2/blob/master/images/1.png)
@@ -92,8 +92,8 @@ to be removed from the game field)**
 – **in  case  game  session  was  finished  at  the  time  the  user  is  reconnecting,  he/she**
 **should be informed and suggested to create or join another session**  
 
-The operating systems used during testing/verification:
-Server - Debian 8 (Raul-Martin)
-Client - Lubuntu 15.10 (Raul-Martin)
-Client - Windows 10 (Lembit)
-Client - Windows 8.1 (Hiie)
+The operating systems used during testing/verification:  
+Server - Debian 8 (Raul-Martin)  
+Client - Lubuntu 15.10 (Raul-Martin)  
+Client - Windows 10 (Lembit)  
+Client - Windows 8.1 (Hiie)  
