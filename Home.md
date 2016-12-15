@@ -91,3 +91,9 @@ to be removed from the game field)**
 * **the previous creator-player can still connect back with lost ownership of the game session**  
 – **in  case  game  session  was  finished  at  the  time  the  user  is  reconnecting,  he/she**
 **should be informed and suggested to create or join another session**  
+
+The operating systems used during testing/verification:
+Server - Debian 8 (Raul-Martin)
+Client - Lubuntu 15.10 (Raul-Martin)
+Client - Windows 10 (Lembit)
+Client - Windows 8.1 (Hiie)
