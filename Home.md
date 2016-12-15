@@ -41,9 +41,12 @@ Once you have created the game, you should specify the desired ship configuratio
 ### Playing
 The goal is to sink all other player ships and have atleast one of your own ship not sunk. 
 
-Playing the game takes place sequentially, each player has his turn to shoot. This is indicated by text and also by orange color as his name background. When shooting, player can click on any of the other boards (as indicated by the green rectangle on top-left of the board) which will be counted as hit shot (against the player whose board it is and the coordinate the click was made on). Player will receive feedback if his shot hit, missed or sunk the enemy ship. Once the ship is sunk, it's shown for all the players.
+Playing the game takes place sequentially, each player has his turn to shoot. This is indicated by text and also by orange color as his name background. When shooting, player can click on any of the other boards (as indicated by the green rectangle on top-left of the board) which will be counted as hit shot (against the player whose board it is and the coordinate the click was made on). Player will receive feedback if his shot hit, missed or sunk the enemy ship. Once the ship is sunk, it's shown for all the players. If player's ship are sunk he will still see the rest of the game played out, however he cannot participate any more nor can other target his board. 
 
 ![](https://github.com/valgma/ds_hw2/blob/master/images/4.png)
+
+The leader (indicated by green background) can kick disconnected players out, simply enter name and click _kick_. Player can leave also, then his board is removed from the game. If the player gets simply disconnected, he can rejoin the game and continue where he left off.
+
 
 ## Requirements
 
