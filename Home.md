@@ -1,5 +1,6 @@
 ## Dependencies
-* [**RabbitMQ**](http://www.rabbitmq.com/download.html) as message broker middleware. Please check the RabbitMQ installation guide (note that Erlang is needed first).
+* [**RabbitMQ**](http://www.rabbitmq.com/download.html) as message broker middleware. Please check the RabbitMQ installation guide (note that Erlang is needed first).  
+
 rabbitmqctl add_user DSHW2 DSHW2  
 
 rabbitmqctl set_permissions -p / DSHW2 ".*" ".*" ".*"  
