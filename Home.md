@@ -45,7 +45,7 @@ Playing the game takes place sequentially, each player has his turn to shoot. Th
 
 ![](https://github.com/valgma/ds_hw2/blob/master/images/4.png)
 
-The leader (indicated by green background) can kick disconnected players out, simply enter name and click _kick_. Player can leave also, then his board is removed from the game. If the player gets simply disconnected, he can rejoin the game and continue where he left off.
+The leader (indicated by green background) can kick disconnected players out, simply enter name and click _kick_. Player can leave also, then his board is removed from the game. If the player gets simply disconnected, he can rejoin the game and continue where he left off. If the player presses _Leave game_ button, he is taken back to the lobby of the server, where he can join/create a new game.
 
 
 ## Requirements
