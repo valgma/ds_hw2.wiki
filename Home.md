@@ -49,26 +49,24 @@ We have a ready mechanic, where the players who have joined place their ships an
 
 * **Once the game session has a battle running the game server has to check the end-game condition, which is the situation where all the ships standing on the battlefield belong to only one player.**
 
-* **Once the shoot is done by player the server must check the hit-conditions  **
-– **if any ships were hit it should be visible for the player who triggered the shoot  **
-– **the suffering player should see his ship attacked, and he/she should see the origin (who did attack him)  **
-– **the other player should not see this positive hit  **
+* **Once the shoot is done by player the server must check the hit-conditions**  
+– **if any ships were hit it should be visible for the player who triggered the shoot**  
+– **the suffering player should see his ship attacked, and he/she should see the origin (who did attack him)**  
+– **the other player should not see this positive hit**  
 
-* **Once the shoot is done by player the server must check the sink-conditions, in other**
-**words: if any ships were hit and if that hit made a ship sink (completely destroyed) ** 
-– **if any ships were sinked it should be visible for everyone at moment of sinking  **
+* **Once the shoot is done by player the server must check the sink-conditions, in other words: if any ships were hit and if that hit made a ship sink (completely destroyed)**  
+– **if any ships were sinked it should be visible for everyone at moment of sinking**  
 
-* **Once the player is out of the game he can do one of the following:  **
-– **leave the game session  **
-– **wait till the remaining players finish the session  **
+* **Once the player is out of the game he can do one of the following:**  
+– **leave the game session**  
+– **wait till the remaining players finish the session**  
 
-* while waiting the player sees everything all ships of all players as well as the
-scores and the damaged ships (so called spectator mode)  
+* **while waiting the player sees everything all ships of all players as well as the scores and the damaged ships (so called spectator mode)**  
 
-* Once the game session is finished the creator-player may restart the session.  
+* **Once the game session is finished the creator-player may restart the session.**  
 
-*  Player should be able to leave the game session at any moment (all his/her ships have
-to be removed from the game field)  
+*  **Player should be able to leave the game session at any moment (all his/her ships have
+to be removed from the game field)**  
 – **in case the creator-player is leaving the game-session the server selects the new owner among the remaining players**  
 – **in case only one player is involved in the game and the others already left, the game session should end**  
 
