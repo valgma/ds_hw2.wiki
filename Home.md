@@ -33,22 +33,22 @@ We have a ready mechanic, where the players who have joined place their ships an
 
 *  **In case users want to join the existing game session, he/she has to position his ships and wait for the master player to start the battle.**
 
-* Once the game session has a battle running the game server must preserve the order of players, allowing them to shoot one after the other.  Each time the shoot is committed by a player, the server must notify the next one of his turn to shoot.
+* **Once the game session has a battle running the game server must preserve the order of players, allowing them to shoot one after the other.  Each time the shoot is committed by a player, the server must notify the next one of his turn to shoot.**
 
-* Once the game session has a battle running the game server has to check the end-game condition, which is the situation where all the ships standing on the battlefield belong to only one player.
+* **Once the game session has a battle running the game server has to check the end-game condition, which is the situation where all the ships standing on the battlefield belong to only one player.**
 
-* Once the shoot is done by player the server must check the hit-conditions  
-– if any ships were hit it should be visible for the player who triggered the shoot  
-– the suffering player should see his ship attacked, and he/she should see the origin (who did attack him)  
-– the other player should not see this positive hit  
+* **Once the shoot is done by player the server must check the hit-conditions  **
+– **if any ships were hit it should be visible for the player who triggered the shoot  **
+– **the suffering player should see his ship attacked, and he/she should see the origin (who did attack him)  **
+– **the other player should not see this positive hit  **
 
-* Once the shoot is done by player the server must check the sink-conditions, in other
-words: if any ships were hit and if that hit made a ship sink (completely destroyed)  
-– if any ships were sinked it should be visible for everyone at moment of sinking  
+* **Once the shoot is done by player the server must check the sink-conditions, in other**
+**words: if any ships were hit and if that hit made a ship sink (completely destroyed) ** 
+– **if any ships were sinked it should be visible for everyone at moment of sinking  **
 
-* Once the player is out of the game he can do one of the following:  
-– leave the game session  
-– wait till the remaining players finish the session  
+* **Once the player is out of the game he can do one of the following:  **
+– **leave the game session  **
+– **wait till the remaining players finish the session  **
 
 * while waiting the player sees everything all ships of all players as well as the
 scores and the damaged ships (so called spectator mode)  
